@@ -8,7 +8,7 @@ terraform {
 
   backend "s3" {
     bucket       = "terraform-remote-state-file-s3" # Must already exist
-    key          = "catalogue_server.tfstate"         # Path inside the bucket
+    key          = "roboshop-component.tfstate"         # Path inside the bucket
     region       = "us-east-1"
     encrypt      = true # Encrypts state at rest
     use_lockfile = true # Enables native S3 locking (.tflock)

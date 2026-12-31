@@ -10,14 +10,23 @@ variable "environment" {
   default = "dev"
 }
 
+variable "component" {
+ 
+}
 
-variable "catalogue_tags" {
+
+
+variable "component_tags" {
   default = {
-    description = "rabbitmq server launching from bastion server"
+    description = "tags for roboshop component"
   }
 }
 
 
 variable "domain_name" {
   default = "manojkumar.blog"
+}
+
+variable "priority" {
+  
 }
