@@ -11,7 +11,7 @@ variable "environment" {
 }
 
 variable "component" {
- 
+ type = string
 }
 
 
@@ -27,6 +27,6 @@ variable "domain_name" {
   default = "manojkumar.blog"
 }
 
-variable "priority" {
-  
+variable "rule_priority" {
+  type= string
 }

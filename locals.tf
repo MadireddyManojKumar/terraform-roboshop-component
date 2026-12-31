@@ -10,8 +10,9 @@ locals {
    frontedn_alb_listener_arn = data.aws_ssm_parameter.frontend_alb_listener_arn.value
    alb_listner_arn = var.component == "frontend" ? local.frontedn_alb_listener_arn : local.backend_alb_listener_arn
    
+   host_header = var.component == "frontend" ? "${var.project_name}-${var.environment}.${var.domain_name}" :   "${var.component}.backend-alb-${var.environment}.${var.domain_name}"
   
-
+ 
   common_tags = {
     Project     = var.project_name
     Environment = var.environment
